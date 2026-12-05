@@ -1,0 +1,10 @@
+MELLOW DIGITALS PORTFOLIO
+
+1) Open README-SETUP.md and follow the steps.
+2) Configure config.js with your Supabase URL + anon key.
+3) Run supabase-setup.sql in Supabase SQL Editor.
+4) Create an Auth user and add its UUID to public.admin_users.
+5) Deploy folder to Cloudflare Pages using GitHub.
+6) Add demos at your website's /admin.html page.
+
+The website is not live until you complete deployment.
