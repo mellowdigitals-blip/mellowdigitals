@@ -2,7 +2,7 @@
 // This key is intended for the browser; protect data with the supplied RLS policies.
 // NEVER paste a Supabase service_role key into this file.
 window.MELLOW_CONFIG = {
-  SUPABASE_URL: "PASTE_YOUR_SUPABASE_PROJECT_URL",
-  SUPABASE_ANON_KEY: "PASTE_YOUR_SUPABASE_ANON_PUBLIC_KEY",
+  SUPABASE_URL: "https://oenkdffxlzkwtsbvhaic.supabase.co",
+  SUPABASE_ANON_KEY: "sb_publishable_0gNpFLns8FoIZYbY5ZKbtA_GVApdhJZ",
   WHATSAPP_NUMBER: "919391114848"
 };
